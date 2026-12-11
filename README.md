@@ -26,4 +26,4 @@ Use Python with Jupyter, pandas, NumPy, matplotlib and seaborn. Obtain the origi
 This is a professional certificate capstone exercise, not a production phishing detector. Dataset provenance, label quality and generalization to newly observed URLs should be evaluated before operational use.
 
 ---
-[Academic and research portfolio](https://github.com/thayajneh)
+[UC Berkeley professional certificate portfolio](https://github.com/thayajneh/thayajneh/tree/main/portfolio/uc-berkeley-mlai) · [Academic and research profile](https://github.com/thayajneh)
